@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base target="_top">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #ffffff;
+            color: #333;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container {
+            max-width: 90%;
+            padding: 20px;
+            z-index: 1;
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            width: 150px;
+            height: auto;
+            animation: fadeIn 1s ease-in-out;
+        }
+        
+        @media (min-width: 768px) {
+            .logo {
+                width: 200px;
+            }
+        }
+
+        h1 {
+            color: #cc0000;
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-top: 0;
+            animation: slideIn 1s ease-in-out;
+        }
+
+        .line {
+            width: 80%;
+            height: 4px;
+            background-color: #cc0000;
+            border-radius: 2px;
+            margin: 20px auto;
+            opacity: 0.8;
+            animation: expand 1.5s ease-in-out;
+        }
+
+        .red-blob {
+            position: absolute;
+            background-color: #cc0000;
+            border-radius: 50%;
+            opacity: 0.1;
+            filter: blur(50px);
+            z-index: 0;
+            animation: pulse 5s infinite ease-in-out;
+        }
+
+        .blob-1 {
+            width: 300px;
+            height: 300px;
+            top: -50px;
+            left: -50px;
+        }
+
+        .blob-2 {
+            width: 400px;
+            height: 400px;
+            bottom: -80px;
+            right: -80px;
+            animation-delay: 2s;
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes expand {
+            from { width: 0; }
+            to { width: 80%; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="red-blob blob-1"></div>
+    <div class="red-blob blob-2"></div>
+    
+    <div class="container">
+        <div class="logo-container">
+            <img src="https://www.srinan.ac.th/wp-content/uploads/2020/03/logo_srinan_png_BLACKv2-300x99.png" alt="โลโก้โรงเรียนศรีน่าน" class="logo">
+        </div>
+        <h1>โรงเรียนสตรีศรีน่าน</h1>
+        <h2>strisrinan School</h2>
+        <div class="line"></div>
+    </div>
+    
+</body>
+</html>
